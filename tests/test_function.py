@@ -1,6 +1,6 @@
 import pytest
 
-from function import average
+from lab8.function import average
 
 
 def test_average_positive():
