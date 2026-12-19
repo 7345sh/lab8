@@ -23,3 +23,6 @@ dev = [
     "flake8 (>=7.5.0,<8.0.0)",
     "httpx (>=0.29.0,<0.30.0)"
 ]
+
+[project.scripts]
+average = "lab8.cli:main"
